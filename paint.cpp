@@ -1,5 +1,5 @@
-﻿// ============================================================
-//  MiniPaint v2.2 - Tamamen sifirdan yazilmis ozel cizim programi
+// ============================================================
+//  MiniPaint v2.3 - Tamamen sifirdan yazilmis ozel cizim programi
 //  Dil: C++ (saf Win32 API + WIC, harici kutuphane YOK)
 //  Bu kodun tamami bu proje icin ozgun olarak yazilmistir.
 // ============================================================
@@ -192,10 +192,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Gorunum", L"&Izgara", L"&%100 Boyut", L"Pencereye &Sigdir", L"S&imetri",
   L"&Yardim", L"&Hakkinda", L"&Dil",
   L"MiniPaint - Ozel Cizim Programi",
-  L"  Arac: %s   Renk: #%02X%02X%02X   Kalinlik: %d   Yaklasim: %d%%   Konum: %d,%d   [Ctrl+S Kaydet, Ctrl+Z Geri Al]",
+  L"  Arac: %ls   Renk: #%02X%02X%02X   Kalinlik: %d   Yaklasim: %d%%   Konum: %d,%d   [Ctrl+S Kaydet, Ctrl+Z Geri Al]",
   L"Hata", L"Dosya acilamadi veya format desteklenmiyor.",
   L"Kaydedilmemis degisiklikler var. Cikmadan once kaydetmek ister misiniz?",
-  L"MiniPaint v2.2\n\nTamamen sifirdan, saf C++ ve Win32 API ile\nozgun olarak yazilmis bir cizim programidir.\nHarici kutuphane icermez.\n\n"
+  L"MiniPaint v2.3\n\nTamamen sifirdan, saf C++ ve Win32 API ile\nozgun olarak yazilmis bir cizim programidir.\nHarici kutuphane icermez.\n\n"
   L"36 arac, 32 adim geri alma, 20 efekt, yaklasim, simetri,\nBMP/PNG/JPEG/GIF/TIFF/ICO destegi ve 29 dil icerir.",
   L"Resim Dosyalari (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"Tamam", L"Iptal", L"Genislik:", L"Yukseklik:",
@@ -249,10 +249,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&View", L"&Grid", L"&Actual Size (100%)", L"&Fit to Window", L"S&ymmetry",
   L"&Help", L"&About", L"&Language",
   L"MiniPaint - Custom Paint Program",
-  L"  Tool: %s   Color: #%02X%02X%02X   Size: %d   Zoom: %d%%   Pos: %d,%d   [Ctrl+S Save, Ctrl+Z Undo]",
+  L"  Tool: %ls   Color: #%02X%02X%02X   Size: %d   Zoom: %d%%   Pos: %d,%d   [Ctrl+S Save, Ctrl+Z Undo]",
   L"Error", L"Could not open file, or the format is not supported.",
   L"There are unsaved changes. Do you want to save before exiting?",
-  L"MiniPaint v2.2\n\nA paint program written entirely from scratch\nin pure C++ and the Win32 API.\nNo external libraries.\n\n"
+  L"MiniPaint v2.3\n\nA paint program written entirely from scratch\nin pure C++ and the Win32 API.\nNo external libraries.\n\n"
   L"Features 36 tools, 32-step undo, 20 effects, zoom, symmetry,\nBMP/PNG/JPEG/GIF/TIFF/ICO support and 29 languages.",
   L"Image Files (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Cancel", L"Width:", L"Height:",
@@ -306,10 +306,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Ansicht", L"&Raster", L"&Originalgröße", L"An Fenster &anpassen", L"S&ymmetrie",
   L"&Hilfe", L"&Info", L"&Sprache",
   L"MiniPaint - Eigenes Malprogramm",
-  L"  Werkzeug: %s   Farbe: #%02X%02X%02X   Größe: %d   Zoom: %d%%   Position: %d,%d   [Strg+S Speichern, Strg+Z Rückgängig]",
+  L"  Werkzeug: %ls   Farbe: #%02X%02X%02X   Größe: %d   Zoom: %d%%   Position: %d,%d   [Strg+S Speichern, Strg+Z Rückgängig]",
   L"Fehler", L"Datei konnte nicht geöffnet werden oder Format wird nicht unterstützt.",
   L"Es gibt ungespeicherte Änderungen. Möchten Sie vor dem Beenden speichern?",
-  L"MiniPaint v2.2\n\nEin Malprogramm, komplett von Grund auf\nin reinem C++ und der Win32-API geschrieben.\nKeine externen Bibliotheken.\n\n"
+  L"MiniPaint v2.3\n\nEin Malprogramm, komplett von Grund auf\nin reinem C++ und der Win32-API geschrieben.\nKeine externen Bibliotheken.\n\n"
   L"36 Werkzeuge, 32-stufiges Rückgängig, 20 Effekte, Zoom, Symmetrie,\nBMP/PNG/JPEG/GIF/TIFF/ICO-Unterstützung und 29 Sprachen.",
   L"Bilddateien (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Abbrechen", L"Breite:", L"Höhe:",
@@ -363,10 +363,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Affichage", L"&Grille", L"Taille &réelle", L"Ajuster à la &fenêtre", L"S&ymétrie",
   L"&Aide", L"À &propos", L"&Langue",
   L"MiniPaint - Programme de dessin personnalisé",
-  L"  Outil : %s   Couleur : #%02X%02X%02X   Taille : %d   Zoom : %d%%   Position : %d,%d   [Ctrl+S Enregistrer, Ctrl+Z Annuler]",
+  L"  Outil : %ls   Couleur : #%02X%02X%02X   Taille : %d   Zoom : %d%%   Position : %d,%d   [Ctrl+S Enregistrer, Ctrl+Z Annuler]",
   L"Erreur", L"Impossible d'ouvrir le fichier ou format non pris en charge.",
   L"Des modifications non enregistrées existent. Voulez-vous enregistrer avant de quitter ?",
-  L"MiniPaint v2.2\n\nUn programme de dessin écrit entièrement à partir de zéro\nen C++ pur et API Win32.\nAucune bibliothèque externe.\n\n"
+  L"MiniPaint v2.3\n\nUn programme de dessin écrit entièrement à partir de zéro\nen C++ pur et API Win32.\nAucune bibliothèque externe.\n\n"
   L"36 outils, annulation 32 pas, 20 effets, zoom, symétrie,\nprise en charge BMP/PNG/JPEG/GIF/TIFF/ICO et 29 langues.",
   L"Fichiers image (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Annuler", L"Largeur :", L"Hauteur :",
@@ -420,10 +420,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Vista", L"Cuad&rícula", L"Tamaño &real (100%)", L"A&justar a ventana", L"S&imetría",
   L"A&yuda", L"&Acerca de", L"&Idioma",
   L"MiniPaint - Programa de dibujo personalizado",
-  L"  Herramienta: %s   Color: #%02X%02X%02X   Grosor: %d   Zoom: %d%%   Posición: %d,%d   [Ctrl+S Guardar, Ctrl+Z Deshacer]",
+  L"  Herramienta: %ls   Color: #%02X%02X%02X   Grosor: %d   Zoom: %d%%   Posición: %d,%d   [Ctrl+S Guardar, Ctrl+Z Deshacer]",
   L"Error", L"No se pudo abrir el archivo o el formato no es compatible.",
   L"Hay cambios sin guardar. ¿Desea guardar antes de salir?",
-  L"MiniPaint v2.2\n\nUn programa de dibujo escrito completamente desde cero\nen C++ puro y API Win32.\nSin bibliotecas externas.\n\n"
+  L"MiniPaint v2.3\n\nUn programa de dibujo escrito completamente desde cero\nen C++ puro y API Win32.\nSin bibliotecas externas.\n\n"
   L"36 herramientas, deshacer de 32 pasos, 20 efectos, zoom, simetría,\ncompatible con BMP/PNG/JPEG/GIF/TIFF/ICO y 29 idiomas.",
   L"Archivos de imagen (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"Aceptar", L"Cancelar", L"Anchura:", L"Altura:",
@@ -477,10 +477,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Visualizza", L"&Griglia", L"&Dimensioni reali", L"A&datta alla finestra", L"Simmetria",
   L"&Aiuto", L"&Informazioni", L"&Lingua",
   L"MiniPaint - Programma di disegno personalizzato",
-  L"  Strumento: %s   Colore: #%02X%02X%02X   Dim.: %d   Zoom: %d%%   Pos.: %d,%d   [Ctrl+S Salva, Ctrl+Z Annulla]",
+  L"  Strumento: %ls   Colore: #%02X%02X%02X   Dim.: %d   Zoom: %d%%   Pos.: %d,%d   [Ctrl+S Salva, Ctrl+Z Annulla]",
   L"Errore", L"Impossibile aprire il file o formato non supportato.",
   L"Ci sono modifiche non salvate. Salvare prima di uscire?",
-  L"MiniPaint v2.2\n\nUn programma di disegno scritto interamente da zero\nin C++ puro e API Win32.\nNessuna libreria esterna.\n\n"
+  L"MiniPaint v2.3\n\nUn programma di disegno scritto interamente da zero\nin C++ puro e API Win32.\nNessuna libreria esterna.\n\n"
   L"36 strumenti, annullamento a 32 passi, 20 effetti, zoom, simmetria,\nsupporto BMP/PNG/JPEG/GIF/TIFF/ICO e 29 lingue.",
   L"File immagine (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Annulla", L"Larghezza:", L"Altezza:",
@@ -534,10 +534,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Ver", L"&Grelha", L"Tamanho &real", L"A&justar à janela", L"Simetria",
   L"A&juda", L"&Sobre", L"&Idioma",
   L"MiniPaint - Programa de pintura personalizado",
-  L"  Ferramenta: %s   Cor: #%02X%02X%02X   Tamanho: %d   Zoom: %d%%   Pos.: %d,%d   [Ctrl+S Guardar, Ctrl+Z Desfazer]",
+  L"  Ferramenta: %ls   Cor: #%02X%02X%02X   Tamanho: %d   Zoom: %d%%   Pos.: %d,%d   [Ctrl+S Guardar, Ctrl+Z Desfazer]",
   L"Erro", L"Não foi possível abrir o ficheiro ou formato não suportado.",
   L"Existem alterações não guardadas. Deseja guardar antes de sair?",
-  L"MiniPaint v2.2\n\nUm programa de pintura escrito inteiramente do zero\nem C++ puro e API Win32.\nSem bibliotecas externas.\n\n"
+  L"MiniPaint v2.3\n\nUm programa de pintura escrito inteiramente do zero\nem C++ puro e API Win32.\nSem bibliotecas externas.\n\n"
   L"36 ferramentas, desfazer de 32 passos, 20 efeitos, zoom, simetria,\nsuporte BMP/PNG/JPEG/GIF/TIFF/ICO e 29 idiomas.",
   L"Ficheiros de imagem (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Cancelar", L"Largura:", L"Altura:",
@@ -591,10 +591,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Вид", L"&Сетка", L"&Реальный размер", L"&По размеру окна", L"Симметрия",
   L"&Справка", L"&О программе", L"&Язык",
   L"MiniPaint - Программа для рисования",
-  L"  Инструмент: %s   Цвет: #%02X%02X%02X   Размер: %d   Масштаб: %d%%   Позиция: %d,%d   [Ctrl+S Сохранить, Ctrl+Z Отменить]",
+  L"  Инструмент: %ls   Цвет: #%02X%02X%02X   Размер: %d   Масштаб: %d%%   Позиция: %d,%d   [Ctrl+S Сохранить, Ctrl+Z Отменить]",
   L"Ошибка", L"Не удалось открыть файл или формат не поддерживается.",
   L"Есть несохранённые изменения. Сохранить перед выходом?",
-  L"MiniPaint v2.2\n\nПрограмма для рисования, полностью написанная с нуля\nна чистом C++ и Win32 API.\nБез внешних библиотек.\n\n"
+  L"MiniPaint v2.3\n\nПрограмма для рисования, полностью написанная с нуля\nна чистом C++ и Win32 API.\nБез внешних библиотек.\n\n"
   L"36 инструмента, отмена на 32 шага, 20 эффектов, масштаб, симметрия,\nподдержка BMP/PNG/JPEG/GIF/TIFF/ICO и 29 языков.",
   L"Файлы изображений (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"ОК", L"Отмена", L"Ширина:", L"Высота:",
@@ -648,10 +648,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"表示(&V)", L"グリッド(&G)", L"実際のサイズ(&A)", L"ウィンドウに合わせる(&F)", L"対称",
   L"ヘルプ(&H)", L"バージョン情報(&A)", L"言語(&L)",
   L"MiniPaint - カスタムペイントプログラム",
-  L"  ツール: %s   色: #%02X%02X%02X   サイズ: %d   ズーム: %d%%   位置: %d,%d   [Ctrl+S 保存, Ctrl+Z 元に戻す]",
+  L"  ツール: %ls   色: #%02X%02X%02X   サイズ: %d   ズーム: %d%%   位置: %d,%d   [Ctrl+S 保存, Ctrl+Z 元に戻す]",
   L"エラー", L"ファイルを開けませんでした。形式がサポートされていない可能性があります。",
   L"保存されていない変更があります。終了する前に保存しますか？",
-  L"MiniPaint v2.2\n\n純粋なC++とWin32 APIだけでゼロから書かれた\nペイントプログラムです。外部ライブラリは使用していません。\n\n"
+  L"MiniPaint v2.3\n\n純粋なC++とWin32 APIだけでゼロから書かれた\nペイントプログラムです。外部ライブラリは使用していません。\n\n"
   L"36種類のツール、32段階の元に戻す、20の効果、ズーム、対称、\nBMP/PNG/JPEG/GIF/TIFF/ICO対応、29か国語対応。",
   L"画像ファイル (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0ビットマップ (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"キャンセル", L"幅:", L"高さ:",
@@ -705,10 +705,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"视图(&V)", L"网格(&G)", L"实际大小(&A)", L"适应窗口(&F)", L"对称",
   L"帮助(&H)", L"关于(&A)", L"语言(&L)",
   L"MiniPaint - 自定义绘图程序",
-  L"  工具: %s   颜色: #%02X%02X%02X   大小: %d   缩放: %d%%   位置: %d,%d   [Ctrl+S 保存, Ctrl+Z 撤销]",
+  L"  工具: %ls   颜色: #%02X%02X%02X   大小: %d   缩放: %d%%   位置: %d,%d   [Ctrl+S 保存, Ctrl+Z 撤销]",
   L"错误", L"无法打开文件，或不支持该格式。",
   L"有未保存的更改。是否在退出前保存？",
-  L"MiniPaint v2.2\n\n完全从零开始用纯C++和Win32 API编写的绘图程序。\n不使用任何外部库。\n\n"
+  L"MiniPaint v2.3\n\n完全从零开始用纯C++和Win32 API编写的绘图程序。\n不使用任何外部库。\n\n"
   L"36种工具、32步撤销、20种特效、缩放、对称、\n支持BMP/PNG/JPEG/GIF/TIFF/ICO和29种语言。",
   L"图像文件 (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0位图 (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"确定", L"取消", L"宽度:", L"高度:",
@@ -762,10 +762,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Weergave", L"&Raster", L"&Werkelijk formaat", L"&Aanpassen aan venster", L"S&ymmetrie",
   L"&Help", L"&Info", L"&Taal",
   L"MiniPaint - Eigen tekenprogramma",
-  L"  Gereedschap: %s   Kleur: #%02X%02X%02X   Grootte: %d   Zoom: %d%%   Positie: %d,%d   [Ctrl+S Opslaan, Ctrl+Z Ongedaan maken]",
+  L"  Gereedschap: %ls   Kleur: #%02X%02X%02X   Grootte: %d   Zoom: %d%%   Positie: %d,%d   [Ctrl+S Opslaan, Ctrl+Z Ongedaan maken]",
   L"Fout", L"Kan bestand niet openen of formaat wordt niet ondersteund.",
   L"Er zijn niet-opgeslagen wijzigingen. Wilt u opslaan voordat u afsluit?",
-  L"MiniPaint v2.2\n\nEen tekenprogramma volledig vanaf nul geschreven\nin pure C++ en de Win32 API.\nGeen externe bibliotheken.\n\n"
+  L"MiniPaint v2.3\n\nEen tekenprogramma volledig vanaf nul geschreven\nin pure C++ en de Win32 API.\nGeen externe bibliotheken.\n\n"
   L"36 gereedschappen, 32-staps ongedaan maken, 20 effecten, zoom, symmetrie,\nBMP/PNG/JPEG/GIF/TIFF/ICO-ondersteuning en 29 talen.",
   L"Afbeeldingsbestanden (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Annuleren", L"Breedte:", L"Hoogte:",
@@ -819,10 +819,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Widok", L"&Siatka", L"&Rzeczywisty rozmiar", L"&Dopasuj do okna", L"S&ymetria",
   L"Pomo&c", L"&Informacje", L"&Język",
   L"MiniPaint - Własny program do rysowania",
-  L"  Narzędzie: %s   Kolor: #%02X%02X%02X   Rozmiar: %d   Zoom: %d%%   Pozycja: %d,%d   [Ctrl+S Zapisz, Ctrl+Z Cofnij]",
+  L"  Narzędzie: %ls   Kolor: #%02X%02X%02X   Rozmiar: %d   Zoom: %d%%   Pozycja: %d,%d   [Ctrl+S Zapisz, Ctrl+Z Cofnij]",
   L"Błąd", L"Nie można otworzyć pliku lub format nie jest obsługiwany.",
   L"Istnieją niezapisane zmiany. Zapisać przed zamknięciem?",
-  L"MiniPaint v2.2\n\nProgram do rysowania napisany całkowicie od zera\nw czystym C++ i Win32 API.\nBez zewnętrznych bibliotek.\n\n"
+  L"MiniPaint v2.3\n\nProgram do rysowania napisany całkowicie od zera\nw czystym C++ i Win32 API.\nBez zewnętrznych bibliotek.\n\n"
   L"36 narzędzia, 32-krotne cofanie, 20 efektów, zoom, symetria,\nobsługa BMP/PNG/JPEG/GIF/TIFF/ICO i 29 języków.",
   L"Pliki graficzne (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Anuluj", L"Szerokość:", L"Wysokość:",
@@ -876,10 +876,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Вигляд", L"&Сітка", L"&Реальний розмір", L"&За розміром вікна", L"Симетрія",
   L"&Довідка", L"&Про програму", L"&Мова",
   L"MiniPaint - Програма для малювання",
-  L"  Інструмент: %s   Колір: #%02X%02X%02X   Розмір: %d   Масштаб: %d%%   Позиція: %d,%d   [Ctrl+S Зберегти, Ctrl+Z Скасувати]",
+  L"  Інструмент: %ls   Колір: #%02X%02X%02X   Розмір: %d   Масштаб: %d%%   Позиція: %d,%d   [Ctrl+S Зберегти, Ctrl+Z Скасувати]",
   L"Помилка", L"Не вдалося відкрити файл або формат не підтримується.",
   L"Є незбережені зміни. Зберегти перед виходом?",
-  L"MiniPaint v2.2\n\nПрограма для малювання, повністю написана з нуля\nна чистому C++ і Win32 API.\nБез зовнішніх бібліотек.\n\n"
+  L"MiniPaint v2.3\n\nПрограма для малювання, повністю написана з нуля\nна чистому C++ і Win32 API.\nБез зовнішніх бібліотек.\n\n"
   L"36 інструменти, скасування на 32 кроки, 20 ефектів, масштаб, симетрія,\nпідтримка BMP/PNG/JPEG/GIF/TIFF/ICO і 29 мов.",
   L"Файли зображень (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"Гаразд", L"Скасувати", L"Ширина:", L"Висота:",
@@ -933,10 +933,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"보기(&V)", L"격자(&G)", L"실제 크기(&A)", L"창에 맞추기(&F)", L"대칭",
   L"도움말(&H)", L"정보(&A)", L"언어(&L)",
   L"MiniPaint - 사용자 정의 그림 프로그램",
-  L"  도구: %s   색: #%02X%02X%02X   크기: %d   확대: %d%%   위치: %d,%d   [Ctrl+S 저장, Ctrl+Z 실행 취소]",
+  L"  도구: %ls   색: #%02X%02X%02X   크기: %d   확대: %d%%   위치: %d,%d   [Ctrl+S 저장, Ctrl+Z 실행 취소]",
   L"오류", L"파일을 열 수 없거나 형식이 지원되지 않습니다.",
   L"저장되지 않은 변경 사항이 있습니다. 종료하기 전에 저장하시겠습니까?",
-  L"MiniPaint v2.2\n\n순수 C++과 Win32 API만으로 처음부터 작성된\n그림 프로그램입니다. 외부 라이브러리를 사용하지 않습니다.\n\n"
+  L"MiniPaint v2.3\n\n순수 C++과 Win32 API만으로 처음부터 작성된\n그림 프로그램입니다. 외부 라이브러리를 사용하지 않습니다.\n\n"
   L"36가지 도구, 32단계 실행 취소, 20가지 효과, 확대, 대칭,\nBMP/PNG/JPEG/GIF/TIFF/ICO 지원 및 29개 언어.",
   L"이미지 파일 (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0비트맵 (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"확인", L"취소", L"너비:", L"높이:",
@@ -990,10 +990,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&عرض", L"&شبكة", L"&الحجم الفعلي", L"&ملاءمة النافذة", L"&تماثل",
   L"&مساعدة", L"&حول", L"&اللغة",
   L"MiniPaint - برنامج رسم مخصص",
-  L"  الأداة: %s   اللون: #%02X%02X%02X   الحجم: %d   التكبير: %d%%   الموضع: %d,%d   [Ctrl+S حفظ، Ctrl+Z تراجع]",
+  L"  الأداة: %ls   اللون: #%02X%02X%02X   الحجم: %d   التكبير: %d%%   الموضع: %d,%d   [Ctrl+S حفظ، Ctrl+Z تراجع]",
   L"خطأ", L"تعذر فتح الملف أو التنسيق غير مدعوم.",
   L"هناك تغييرات غير محفوظة. هل تريد الحفظ قبل الخروج؟",
-  L"MiniPaint v2.2\n\nبرنامج رسم مكتوب بالكامل من الصفر\nبلغة C++ النقية وواجهة Win32.\nبدون مكتبات خارجية.\n\n"
+  L"MiniPaint v2.3\n\nبرنامج رسم مكتوب بالكامل من الصفر\nبلغة C++ النقية وواجهة Win32.\nبدون مكتبات خارجية.\n\n"
   L"36 أداة، تراجع 32 خطوة، 20 تأثيراً، تكبير، تماثل،\nودعم BMP/PNG/JPEG/GIF/TIFF/ICO و29 لغة.",
   L"ملفات الصور (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"موافق", L"إلغاء", L"العرض:", L"الارتفاع:",
@@ -1047,10 +1047,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&दृश्य", L"&ग्रिड", L"&वास्तविक आकार", L"&विंडो में फिट", L"&सममिति",
   L"&सहायता", L"&परिचय", L"&भाषा",
   L"MiniPaint - कस्टम पेंट प्रोग्राम",
-  L"  उपकरण: %s   रंग: #%02X%02X%02X   आकार: %d   ज़ूम: %d%%   स्थिति: %d,%d   [Ctrl+S सहेजें, Ctrl+Z पूर्ववत]",
+  L"  उपकरण: %ls   रंग: #%02X%02X%02X   आकार: %d   ज़ूम: %d%%   स्थिति: %d,%d   [Ctrl+S सहेजें, Ctrl+Z पूर्ववत]",
   L"त्रुटि", L"फ़ाइल नहीं खुल सकी या प्रारूप समर्थित नहीं है।",
   L"सहेजे न गए परिवर्तन हैं। बाहर निकलने से पहले सहेजें?",
-  L"MiniPaint v2.2\n\nशुद्ध C++ और Win32 API में पूरी तरह शुरुआत से\nलिखा गया पेंट प्रोग्राम। कोई बाहरी लाइब्रेरी नहीं।\n\n"
+  L"MiniPaint v2.3\n\nशुद्ध C++ और Win32 API में पूरी तरह शुरुआत से\nलिखा गया पेंट प्रोग्राम। कोई बाहरी लाइब्रेरी नहीं।\n\n"
   L"36 उपकरण, 32-चरण पूर्ववत, 20 प्रभाव, ज़ूम, सममिति,\nBMP/PNG/JPEG/GIF/TIFF/ICO समर्थन और 29 भाषाएँ।",
   L"छवि फ़ाइलें (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"ठीक", L"रद्द करें", L"चौड़ाई:", L"ऊँचाई:",
@@ -1104,10 +1104,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Tampilan", L"&Kisi", L"&Ukuran Asli (100%)", L"&Muat di Jendela", L"S&imetri",
   L"&Bantuan", L"&Tentang", L"&Bahasa",
   L"MiniPaint - Program Gambar Kustom",
-  L"  Alat: %s   Warna: #%02X%02X%02X   Ukuran: %d   Zoom: %d%%   Posisi: %d,%d   [Ctrl+S Simpan, Ctrl+Z Urungkan]",
+  L"  Alat: %ls   Warna: #%02X%02X%02X   Ukuran: %d   Zoom: %d%%   Posisi: %d,%d   [Ctrl+S Simpan, Ctrl+Z Urungkan]",
   L"Kesalahan", L"Berkas tidak dapat dibuka atau format tidak didukung.",
   L"Ada perubahan yang belum disimpan. Simpan sebelum keluar?",
-  L"MiniPaint v2.2\n\nProgram gambar yang ditulis sepenuhnya dari awal\ndengan C++ murni dan Win32 API.\nTanpa pustaka eksternal.\n\n"
+  L"MiniPaint v2.3\n\nProgram gambar yang ditulis sepenuhnya dari awal\ndengan C++ murni dan Win32 API.\nTanpa pustaka eksternal.\n\n"
   L"36 alat, urungkan 32 langkah, 20 efek, zoom, simetri,\ndukungan BMP/PNG/JPEG/GIF/TIFF/ICO dan 29 bahasa.",
   L"Berkas Gambar (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Batal", L"Lebar:", L"Tinggi:",
@@ -1161,10 +1161,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Hiển thị", L"&Lưới", L"&Kích thước thật (100%)", L"&Vừa cửa sổ", L"Đố&i xứng",
   L"&Trợ giúp", L"&Giới thiệu", L"&Ngôn ngữ",
   L"MiniPaint - Chương trình vẽ tùy chỉnh",
-  L"  Công cụ: %s   Màu: #%02X%02X%02X   Cỡ: %d   Thu phóng: %d%%   Vị trí: %d,%d   [Ctrl+S Lưu, Ctrl+Z Hoàn tác]",
+  L"  Công cụ: %ls   Màu: #%02X%02X%02X   Cỡ: %d   Thu phóng: %d%%   Vị trí: %d,%d   [Ctrl+S Lưu, Ctrl+Z Hoàn tác]",
   L"Lỗi", L"Không thể mở tệp hoặc định dạng không được hỗ trợ.",
   L"Có thay đổi chưa lưu. Bạn có muốn lưu trước khi thoát không?",
-  L"MiniPaint v2.2\n\nChương trình vẽ được viết hoàn toàn từ đầu\nbằng C++ thuần và Win32 API.\nKhông dùng thư viện ngoài.\n\n"
+  L"MiniPaint v2.3\n\nChương trình vẽ được viết hoàn toàn từ đầu\nbằng C++ thuần và Win32 API.\nKhông dùng thư viện ngoài.\n\n"
   L"36 công cụ, hoàn tác 32 bước, 20 hiệu ứng, thu phóng, đối xứng,\nhỗ trợ BMP/PNG/JPEG/GIF/TIFF/ICO và 29 ngôn ngữ.",
   L"Tệp hình ảnh (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Hủy", L"Chiều rộng:", L"Chiều cao:",
@@ -1218,10 +1218,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&มุมมอง", L"&เส้นตาราง", L"&ขนาดจริง (100%)", L"&พอดีหน้าต่าง", L"&สมมาตร",
   L"&ช่วยเหลือ", L"&เกี่ยวกับ", L"&ภาษา",
   L"MiniPaint - โปรแกรมวาดภาพ",
-  L"  เครื่องมือ: %s   สี: #%02X%02X%02X   ขนาด: %d   ซูม: %d%%   ตำแหน่ง: %d,%d   [Ctrl+S บันทึก, Ctrl+Z เลิกทำ]",
+  L"  เครื่องมือ: %ls   สี: #%02X%02X%02X   ขนาด: %d   ซูม: %d%%   ตำแหน่ง: %d,%d   [Ctrl+S บันทึก, Ctrl+Z เลิกทำ]",
   L"ข้อผิดพลาด", L"ไม่สามารถเปิดไฟล์หรือรูปแบบไม่รองรับ",
   L"มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก ต้องการบันทึกก่อนออกหรือไม่?",
-  L"MiniPaint v2.2\n\nโปรแกรมวาดภาพที่เขียนขึ้นใหม่ทั้งหมด\nด้วย C++ ล้วนและ Win32 API\nไม่มีไลบรารีภายนอก\n\n"
+  L"MiniPaint v2.3\n\nโปรแกรมวาดภาพที่เขียนขึ้นใหม่ทั้งหมด\nด้วย C++ ล้วนและ Win32 API\nไม่มีไลบรารีภายนอก\n\n"
   L"มี 36 เครื่องมือ เลิกทำ 32 ขั้น 20 เอฟเฟกต์ ซูม สมมาตร\nรองรับ BMP/PNG/JPEG/GIF/TIFF/ICO และ 29 ภาษา",
   L"ไฟล์รูปภาพ (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"ตกลง", L"ยกเลิก", L"ความกว้าง:", L"ความสูง:",
@@ -1275,10 +1275,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Προβολή", L"&Πλέγμα", L"&Πραγματικό μέγεθος (100%)", L"&Προσαρμογή στο παράθυρο", L"Σ&υμμετρία",
   L"&Βοήθεια", L"&Σχετικά", L"&Γλώσσα",
   L"MiniPaint - Πρόγραμμα ζωγραφικής",
-  L"  Εργαλείο: %s   Χρώμα: #%02X%02X%02X   Μέγεθος: %d   Ζουμ: %d%%   Θέση: %d,%d   [Ctrl+S Αποθήκευση, Ctrl+Z Αναίρεση]",
+  L"  Εργαλείο: %ls   Χρώμα: #%02X%02X%02X   Μέγεθος: %d   Ζουμ: %d%%   Θέση: %d,%d   [Ctrl+S Αποθήκευση, Ctrl+Z Αναίρεση]",
   L"Σφάλμα", L"Δεν ήταν δυνατό το άνοιγμα του αρχείου ή η μορφή δεν υποστηρίζεται.",
   L"Υπάρχουν μη αποθηκευμένες αλλαγές. Να αποθηκευτούν πριν από την έξοδο;",
-  L"MiniPaint v2.2\n\nΠρόγραμμα ζωγραφικής γραμμένο εξ ολοκλήρου από την αρχή\nσε καθαρή C++ και Win32 API.\nΧωρίς εξωτερικές βιβλιοθήκες.\n\n"
+  L"MiniPaint v2.3\n\nΠρόγραμμα ζωγραφικής γραμμένο εξ ολοκλήρου από την αρχή\nσε καθαρή C++ και Win32 API.\nΧωρίς εξωτερικές βιβλιοθήκες.\n\n"
   L"36 εργαλεία, αναίρεση 32 βημάτων, 20 εφέ, ζουμ, συμμετρία,\nυποστήριξη BMP/PNG/JPEG/GIF/TIFF/ICO και 29 γλώσσες.",
   L"Αρχεία εικόνας (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Άκυρο", L"Πλάτος:", L"Ύψος:",
@@ -1332,10 +1332,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Zobrazení", L"&Mřížka", L"&Skutečná velikost (100%)", L"&Přizpůsobit oknu", L"S&ymetrie",
   L"&Nápověda", L"&O programu", L"&Jazyk",
   L"MiniPaint - Vlastní malovací program",
-  L"  Nástroj: %s   Barva: #%02X%02X%02X   Velikost: %d   Přiblížení: %d%%   Pozice: %d,%d   [Ctrl+S Uložit, Ctrl+Z Zpět]",
+  L"  Nástroj: %ls   Barva: #%02X%02X%02X   Velikost: %d   Přiblížení: %d%%   Pozice: %d,%d   [Ctrl+S Uložit, Ctrl+Z Zpět]",
   L"Chyba", L"Soubor nelze otevřít nebo formát není podporován.",
   L"Existují neuložené změny. Chcete před ukončením uložit?",
-  L"MiniPaint v2.2\n\nMalovací program napsaný zcela od nuly\nv čistém C++ a Win32 API.\nBez externích knihoven.\n\n"
+  L"MiniPaint v2.3\n\nMalovací program napsaný zcela od nuly\nv čistém C++ a Win32 API.\nBez externích knihoven.\n\n"
   L"36 nástrojů, vracení o 32 kroků, 20 efektů, zoom, symetrie,\npodpora BMP/PNG/JPEG/GIF/TIFF/ICO a 29 jazyků.",
   L"Soubory obrázků (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Storno", L"Šířka:", L"Výška:",
@@ -1389,10 +1389,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Visa", L"&Rutnät", L"&Verklig storlek (100%)", L"&Anpassa till fönster", L"S&ymmetri",
   L"&Hjälp", L"&Om", L"&Språk",
   L"MiniPaint - Eget ritprogram",
-  L"  Verktyg: %s   Färg: #%02X%02X%02X   Storlek: %d   Zoom: %d%%   Position: %d,%d   [Ctrl+S Spara, Ctrl+Z Ångra]",
+  L"  Verktyg: %ls   Färg: #%02X%02X%02X   Storlek: %d   Zoom: %d%%   Position: %d,%d   [Ctrl+S Spara, Ctrl+Z Ångra]",
   L"Fel", L"Kunde inte öppna filen eller formatet stöds inte.",
   L"Det finns osparade ändringar. Vill du spara innan du avslutar?",
-  L"MiniPaint v2.2\n\nEtt ritprogram skrivet helt från grunden\ni ren C++ och Win32 API.\nInga externa bibliotek.\n\n"
+  L"MiniPaint v2.3\n\nEtt ritprogram skrivet helt från grunden\ni ren C++ och Win32 API.\nInga externa bibliotek.\n\n"
   L"36 verktyg, 32-stegs ångra, 20 effekter, zoom, symmetri,\nBMP/PNG/JPEG/GIF/TIFF/ICO-stöd och 29 språk.",
   L"Bildfiler (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Avbryt", L"Bredd:", L"Höjd:",
@@ -1446,10 +1446,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Nézet", L"&Rács", L"&Valós méret (100%)", L"&Ablakhoz igazítás", L"S&zimmetria",
   L"&Súgó", L"&Névjegy", L"&Nyelv",
   L"MiniPaint - Egyéni rajzprogram",
-  L"  Eszköz: %s   Szín: #%02X%02X%02X   Méret: %d   Nagyítás: %d%%   Pozíció: %d,%d   [Ctrl+S Mentés, Ctrl+Z Visszavonás]",
+  L"  Eszköz: %ls   Szín: #%02X%02X%02X   Méret: %d   Nagyítás: %d%%   Pozíció: %d,%d   [Ctrl+S Mentés, Ctrl+Z Visszavonás]",
   L"Hiba", L"A fájl nem nyitható meg, vagy a formátum nem támogatott.",
   L"Nem mentett módosítások vannak. Menti kilépés előtt?",
-  L"MiniPaint v2.2\n\nTeljesen a nulláról írt rajzprogram\ntiszta C++ és Win32 API használatával.\nKülső könyvtárak nélkül.\n\n"
+  L"MiniPaint v2.3\n\nTeljesen a nulláról írt rajzprogram\ntiszta C++ és Win32 API használatával.\nKülső könyvtárak nélkül.\n\n"
   L"36 eszköz, 32 lépéses visszavonás, 20 effekt, nagyítás, szimmetria,\nBMP/PNG/JPEG/GIF/TIFF/ICO támogatás és 29 nyelv.",
   L"Képfájlok (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Mégse", L"Szélesség:", L"Magasság:",
@@ -1503,10 +1503,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Vizualizare", L"&Grilă", L"&Dimensiune reală (100%)", L"&Potrivire în fereastră", L"S&imetrie",
   L"&Ajutor", L"&Despre", L"&Limbă",
   L"MiniPaint - Program de desen personalizat",
-  L"  Instrument: %s   Culoare: #%02X%02X%02X   Dimensiune: %d   Zoom: %d%%   Poziție: %d,%d   [Ctrl+S Salvare, Ctrl+Z Anulare]",
+  L"  Instrument: %ls   Culoare: #%02X%02X%02X   Dimensiune: %d   Zoom: %d%%   Poziție: %d,%d   [Ctrl+S Salvare, Ctrl+Z Anulare]",
   L"Eroare", L"Fișierul nu a putut fi deschis sau formatul nu este acceptat.",
   L"Există modificări nesalvate. Doriți să salvați înainte de ieșire?",
-  L"MiniPaint v2.2\n\nUn program de desen scris integral de la zero\nîn C++ pur și Win32 API.\nFără biblioteci externe.\n\n"
+  L"MiniPaint v2.3\n\nUn program de desen scris integral de la zero\nîn C++ pur și Win32 API.\nFără biblioteci externe.\n\n"
   L"36 de instrumente, anulare în 32 de pași, 20 de efecte, zoom, simetrie,\nsuport BMP/PNG/JPEG/GIF/TIFF/ICO și 29 de limbi.",
   L"Fișiere imagine (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Anulare", L"Lățime:", L"Înălțime:",
@@ -1560,10 +1560,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Vis", L"&Gitter", L"&Faktisk størrelse (100%)", L"&Tilpas til vindue", L"S&ymmetri",
   L"&Hjælp", L"&Om", L"&Sprog",
   L"MiniPaint - Tilpasset maleprogram",
-  L"  Værktøj: %s   Farve: #%02X%02X%02X   Størrelse: %d   Zoom: %d%%   Position: %d,%d   [Ctrl+S Gem, Ctrl+Z Fortryd]",
+  L"  Værktøj: %ls   Farve: #%02X%02X%02X   Størrelse: %d   Zoom: %d%%   Position: %d,%d   [Ctrl+S Gem, Ctrl+Z Fortryd]",
   L"Fejl", L"Filen kunne ikke åbnes, eller formatet understøttes ikke.",
   L"Der er ikke-gemte ændringer. Vil du gemme før afslutning?",
-  L"MiniPaint v2.2\n\nEt maleprogram skrevet helt fra bunden\ni ren C++ og Win32 API.\nIngen eksterne biblioteker.\n\n"
+  L"MiniPaint v2.3\n\nEt maleprogram skrevet helt fra bunden\ni ren C++ og Win32 API.\nIngen eksterne biblioteker.\n\n"
   L"36 værktøjer, 32-trins fortryd, 20 effekter, zoom, symmetri,\nBMP/PNG/JPEG/GIF/TIFF/ICO-understøttelse og 29 sprog.",
   L"Billedfiler (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Annuller", L"Bredde:", L"Højde:",
@@ -1617,10 +1617,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Näkymä", L"&Ruudukko", L"&Todellinen koko (100%)", L"&Sovita ikkunaan", L"S&ymmetria",
   L"&Ohje", L"&Tietoja", L"&Kieli",
   L"MiniPaint - Mukautettu piirto-ohjelma",
-  L"  Työkalu: %s   Väri: #%02X%02X%02X   Koko: %d   Zoomaus: %d%%   Sijainti: %d,%d   [Ctrl+S Tallenna, Ctrl+Z Kumoa]",
+  L"  Työkalu: %ls   Väri: #%02X%02X%02X   Koko: %d   Zoomaus: %d%%   Sijainti: %d,%d   [Ctrl+S Tallenna, Ctrl+Z Kumoa]",
   L"Virhe", L"Tiedostoa ei voitu avata tai muotoa ei tueta.",
   L"Tallentamattomia muutoksia on. Haluatko tallentaa ennen poistumista?",
-  L"MiniPaint v2.2\n\nTäysin alusta kirjoitettu piirto-ohjelma\npuhtaalla C++:lla ja Win32 API:lla.\nEi ulkoisia kirjastoja.\n\n"
+  L"MiniPaint v2.3\n\nTäysin alusta kirjoitettu piirto-ohjelma\npuhtaalla C++:lla ja Win32 API:lla.\nEi ulkoisia kirjastoja.\n\n"
   L"36 työkalua, 32-askeleen kumoaminen, 20 tehostetta, zoomaus, symmetria,\nBMP/PNG/JPEG/GIF/TIFF/ICO-tuki ja 29 kieltä.",
   L"Kuvatiedostot (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Peruuta", L"Leveys:", L"Korkeus:",
@@ -1674,10 +1674,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Visning", L"&Rutenett", L"&Faktisk størrelse (100%)", L"&Tilpass til vindu", L"S&ymmetri",
   L"&Hjelp", L"&Om", L"&Språk",
   L"MiniPaint - Tilpasset maleprogram",
-  L"  Verktøy: %s   Farge: #%02X%02X%02X   Størrelse: %d   Zoom: %d%%   Posisjon: %d,%d   [Ctrl+S Lagre, Ctrl+Z Angre]",
+  L"  Verktøy: %ls   Farge: #%02X%02X%02X   Størrelse: %d   Zoom: %d%%   Posisjon: %d,%d   [Ctrl+S Lagre, Ctrl+Z Angre]",
   L"Feil", L"Kunne ikke åpne filen, eller formatet støttes ikke.",
   L"Det finnes ulagrede endringer. Vil du lagre før du avslutter?",
-  L"MiniPaint v2.2\n\nEt maleprogram skrevet helt fra bunnen av\ni ren C++ og Win32 API.\nIngen eksterne biblioteker.\n\n"
+  L"MiniPaint v2.3\n\nEt maleprogram skrevet helt fra bunnen av\ni ren C++ og Win32 API.\nIngen eksterne biblioteker.\n\n"
   L"36 verktøy, 32-stegs angre, 20 effekter, zoom, symmetri,\nBMP/PNG/JPEG/GIF/TIFF/ICO-støtte og 29 språk.",
   L"Bildefiler (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Avbryt", L"Bredde:", L"Høyde:",
@@ -1731,10 +1731,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Изглед", L"&Мрежа", L"&Реален размер (100%)", L"&Побери в прозореца", L"С&иметрия",
   L"&Помощ", L"&Относно", L"&Език",
   L"MiniPaint - Програма за рисуване",
-  L"  Инструмент: %s   Цвят: #%02X%02X%02X   Размер: %d   Увеличение: %d%%   Позиция: %d,%d   [Ctrl+S Запази, Ctrl+Z Отмяна]",
+  L"  Инструмент: %ls   Цвят: #%02X%02X%02X   Размер: %d   Увеличение: %d%%   Позиция: %d,%d   [Ctrl+S Запази, Ctrl+Z Отмяна]",
   L"Грешка", L"Файлът не може да бъде отворен или форматът не се поддържа.",
   L"Има незапазени промени. Искате ли да запазите преди изход?",
-  L"MiniPaint v2.2\n\nПрограма за рисуване, написана изцяло от нулата\nна чист C++ и Win32 API.\nБез външни библиотеки.\n\n"
+  L"MiniPaint v2.3\n\nПрограма за рисуване, написана изцяло от нулата\nна чист C++ и Win32 API.\nБез външни библиотеки.\n\n"
   L"36 инструмента, отмяна на 32 стъпки, 20 ефекта, увеличение, симетрия,\nподдръжка на BMP/PNG/JPEG/GIF/TIFF/ICO и 29 езика.",
   L"Файлове с изображения (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Отказ", L"Ширина:", L"Височина:",
@@ -1788,10 +1788,10 @@ static const wchar_t* METIN[DIL_SAYISI][M_METIN_SAYISI] = {
   L"&Prikaz", L"&Mreža", L"&Stvarna veličina (100%)", L"&Prilagodi prozoru", L"S&imetrija",
   L"&Pomoć", L"&O programu", L"&Jezik",
   L"MiniPaint - Prilagođeni program za crtanje",
-  L"  Alat: %s   Boja: #%02X%02X%02X   Veličina: %d   Zum: %d%%   Položaj: %d,%d   [Ctrl+S Spremi, Ctrl+Z Poništi]",
+  L"  Alat: %ls   Boja: #%02X%02X%02X   Veličina: %d   Zum: %d%%   Položaj: %d,%d   [Ctrl+S Spremi, Ctrl+Z Poništi]",
   L"Greška", L"Datoteka se ne može otvoriti ili format nije podržan.",
   L"Postoje nespremljene promjene. Želite li spremiti prije izlaska?",
-  L"MiniPaint v2.2\n\nProgram za crtanje napisan potpuno od nule\nu čistom C++ i Win32 API-ju.\nBez vanjskih biblioteka.\n\n"
+  L"MiniPaint v2.3\n\nProgram za crtanje napisan potpuno od nule\nu čistom C++ i Win32 API-ju.\nBez vanjskih biblioteka.\n\n"
   L"36 alata, poništavanje u 32 koraka, 20 efekata, zum, simetrija,\npodrška za BMP/PNG/JPEG/GIF/TIFF/ICO i 29 jezika.",
   L"Datoteke slika (*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico)\0*.bmp;*.png;*.jpg;*.jpeg;*.gif;*.tif;*.tiff;*.ico\0Bitmap (*.bmp)\0*.bmp\0PNG (*.png)\0*.png\0JPEG (*.jpg;*.jpeg)\0*.jpg;*.jpeg\0GIF (*.gif)\0*.gif\0TIFF (*.tif;*.tiff)\0*.tif;*.tiff\0ICO (*.ico)\0*.ico\0",
   L"OK", L"Odustani", L"Širina:", L"Visina:",
@@ -1909,6 +1909,7 @@ struct Uygulama {
     bool      secimTanimla;    // su an dikdortgen ciziliyor
     bool      secimTasima;     // su an tasima yapiliyor
     bool      secimKesildi;    // icerik tuvalden alinip yuzuyor
+    bool      secimYapisti;    // yuzen icerik panodan geldi (Esc = iptal)
     RECT      secim;           // tuval koordinati
     RECT      secimEv;         // kesildigi ilk konum
     POINT     secimAnchor;
@@ -1974,8 +1975,10 @@ static float ZoomF() { return ZOOM_ADIM[g.zoomIdx] / 100.0f; }
 static void Ekran2Tuval(int sx, int sy, int& cx, int& cy)
 {
     float z = ZoomF();
-    cx = (int)((sx - g.panX) / z);
-    cy = (int)((sy - TOOLBAR_H - g.panY) / z);
+    // floor: negatif degerler sifira yuvarlanmasin; yoksa %150 yaklasimda
+    // tuvalin 1 px soluna tiklamak (0,0) olarak sayiliyordu
+    cx = (int)floor((sx - g.panX) / (double)z);
+    cy = (int)floor((sy - TOOLBAR_H - g.panY) / (double)z);
 }
 
 // ------------------------------------------------------------
@@ -2321,11 +2324,25 @@ static bool DolguYap(HDC dc, int basX, int basY, COLORREF yeniRenk)
     const BYTE nb = GetBValue(yeniRenk), ng = GetGValue(yeniRenk), nr = GetRValue(yeniRenk);
     if (hb == nb && hg == ng && hr == nr) { free(buf); return false; }  // ayni renk
 
-    int kapasite = W * H;
-    POINT* yigin = (POINT*)malloc(sizeof(POINT) * kapasite);
+    // Yigin: eskiden W*H elemanlik tek parca ayriliyordu (8192x8192 icin
+    // ~512 MB). Bellek yetmeyince dolgu sessizce hicbir sey yapmiyordu.
+    // Artik kucuk baslayip yalnizca gerektikce ikiye katliyoruz; gercek
+    // ihtiyac tuval yuksekligi mertebesindedir.
+    int kapasite = 1024;
+    POINT* yigin = (POINT*)malloc(sizeof(POINT) * (size_t)kapasite);
     if (!yigin) { free(buf); return false; }
     int ust = 0;
-    yigin[ust].x = (SHORT)basX; yigin[ust].y = (SHORT)basY; ust++;
+    auto yiginEkle = [&](int px, int py) -> bool {
+        if (ust >= kapasite) {
+            int yeni = kapasite * 2;
+            POINT* t = (POINT*)realloc(yigin, sizeof(POINT) * (size_t)yeni);
+            if (!t) return false;   // bellek yok: elde boyananla yetin
+            yigin = t; kapasite = yeni;
+        }
+        yigin[ust].x = (SHORT)px; yigin[ust].y = (SHORT)py; ust++;
+        return true;
+    };
+    yiginEkle(basX, basY);
 
     while (ust > 0) {
         ust--;
@@ -2342,16 +2359,16 @@ static bool DolguYap(HDC dc, int basX, int basY, COLORREF yeniRenk)
             if (y > 0) {
                 BYTE* p = px - (size_t)W * 4;
                 bool esit = (p[0] == hb && p[1] == hg && p[2] == hr);
-                if (esit && !ustEkle && ust < kapasite) {
-                    yigin[ust].x = (SHORT)x; yigin[ust].y = (SHORT)(y - 1); ust++;
+                if (esit && !ustEkle) {
+                    if (!yiginEkle(x, y - 1)) break;
                     ustEkle = true;
                 } else if (!esit) ustEkle = false;
             }
             if (y < H - 1) {
                 BYTE* p = px + (size_t)W * 4;
                 bool esit = (p[0] == hb && p[1] == hg && p[2] == hr);
-                if (esit && !altEkle && ust < kapasite) {
-                    yigin[ust].x = (SHORT)x; yigin[ust].y = (SHORT)(y + 1); ust++;
+                if (esit && !altEkle) {
+                    if (!yiginEkle(x, y + 1)) break;
                     altEkle = true;
                 } else if (!esit) altEkle = false;
             }
@@ -3124,8 +3141,8 @@ static void SekilCiz(HDC dc, Arac arac, POINT a, POINT b, COLORREF renk, int kal
         double dx = b.x - a.x, dy = b.y - a.y;
         double len = sqrt(dx * dx + dy * dy);
         if (len < 4) break;
-        unsigned tohum = (unsigned)(a.x * 73856093) ^ (unsigned)(a.y * 19349663) ^
-                         (unsigned)(b.x * 83492791) ^ (unsigned)(b.y * 2654435761u);
+        unsigned tohum = (unsigned)a.x * 73856093u ^ (unsigned)a.y * 19349663u ^
+                         (unsigned)b.x * 83492791u ^ (unsigned)b.y * 2654435761u;
         const int N = 42;
         for (int i = 0; i < N; i++) {
             tohum = tohum * 1664525u + 1013904223u;   // LCG: tekrarlanabilir
@@ -3575,7 +3592,10 @@ static bool BmpKaydet(const wchar_t* yol)
 
     BITMAPINFO bilgi = {};
     bilgi.bmiHeader = bi;
-    GetDIBits(g.tuvalDC, g.tuvalBMP, 0, g.tuvalH, veri, &bilgi, DIB_RGB_COLORS);
+    if (GetDIBits(g.tuvalDC, g.tuvalBMP, 0, g.tuvalH, veri, &bilgi, DIB_RGB_COLORS) == 0) {
+        free(veri);     // tuvalden piksel okunamadi: bos dosya yazma
+        return false;
+    }
 
     BITMAPFILEHEADER bh = {};
     bh.bfType = 0x4D42;
@@ -3584,11 +3604,14 @@ static bool BmpKaydet(const wchar_t* yol)
 
     HANDLE h = CreateFileW(yol, GENERIC_WRITE, 0, NULL, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, NULL);
     if (h == INVALID_HANDLE_VALUE) { free(veri); return false; }
-    DWORD yazilan;
-    WriteFile(h, &bh, sizeof(bh), &yazilan, NULL);
-    WriteFile(h, &bi, sizeof(bi), &yazilan, NULL);
-    WriteFile(h, veri, veriBoyut, &yazilan, NULL);
+    // Yazma hatalari (disk dolu, izin yok...) eskiden yok sayiliyordu: yarim
+    // kalan dosya icin bile 'kaydedildi' deniyordu. Artik her parca dogrulanir.
+    DWORD yazilan = 0;
+    bool tamam = WriteFile(h, &bh, (DWORD)sizeof(bh), &yazilan, NULL) && yazilan == (DWORD)sizeof(bh);
+    if (tamam) tamam = WriteFile(h, &bi, (DWORD)sizeof(bi), &yazilan, NULL) && yazilan == (DWORD)sizeof(bi);
+    if (tamam) tamam = WriteFile(h, veri, (DWORD)veriBoyut, &yazilan, NULL) && yazilan == (DWORD)veriBoyut;
     CloseHandle(h);
+    if (!tamam) { DeleteFileW(yol); free(veri); return false; }   // yarim dosyayi birakma
     free(veri);
     return true;
 }
@@ -3609,16 +3632,21 @@ static bool BmpYukle(const wchar_t* yol)
         CloseHandle(h);
         return false;
     }
-    int w = bi.biWidth;
-    int hh = bi.biHeight;
-    bool alttan = hh > 0;
-    if (hh < 0) hh = -hh;
+    if (bh.bfOffBits < sizeof(BITMAPFILEHEADER) + sizeof(BITMAPINFOHEADER)) {
+        CloseHandle(h);     // piksel verisi basliklarin onunde olamaz
+        return false;
+    }
     // Bozuk/kotu niyetli dosyalara karsi sinir: asiri genislikler tamsayi
-    // tasmansi ve bellek tukenmesi yaratirdi (WIC yukleyiciyle ayni sinir)
-    if (w <= 0 || hh <= 0 || w > 8192 || hh > 8192) {
+    // tasmansi ve bellek tukenmesi yaratirdi (WIC yukleyiciyle ayni sinir).
+    // biHeight == INT_MIN icin -biHeight tasmasi da bu aralik denetimiyle onlenir.
+    if (bi.biWidth <= 0 || bi.biWidth > 8192 ||
+        bi.biHeight == 0 || bi.biHeight < -8192 || bi.biHeight > 8192) {
         CloseHandle(h);
         return false;
     }
+    int w = bi.biWidth;
+    bool alttan = bi.biHeight > 0;
+    int hh = alttan ? bi.biHeight : -bi.biHeight;
     int baytRenk = bi.biBitCount / 8;
     int satirBayt = ((w * baytRenk + 3) / 4) * 4;
     BYTE* veri = (BYTE*)malloc((size_t)satirBayt * hh);
@@ -3626,6 +3654,9 @@ static bool BmpYukle(const wchar_t* yol)
     SetFilePointer(h, bh.bfOffBits, NULL, FILE_BEGIN);
     ReadFile(h, veri, (DWORD)((size_t)satirBayt * hh), &okunan, NULL);
     CloseHandle(h);
+    // Kesik/bozuk dosya: piksel verisi eksik okunduysa reddet; yoksa
+    // ayirilan bellegin okunmamis kismi tuvalde cop goruntu olustururdu
+    if (okunan < (DWORD)((size_t)satirBayt * hh)) { free(veri); return false; }
 
     // Tuval yaratimi basarisiz olursa eski tuvalin ustune yazilmaz
     if (!TuvalOlustur(w, hh, RGB(255, 255, 255))) { free(veri); return false; }
@@ -4038,11 +4069,15 @@ static bool ReferansYukle(const wchar_t* yol)
             if (yeni && bits) {
                 memcpy(bits, buf, (size_t)w * h * 4);
                 g.refDC = CreateCompatibleDC(ekran);
-                g.refBMP = yeni;
-                g.refEski = (HBITMAP)SelectObject(g.refDC, g.refBMP);
-                g.refW = w; g.refH = h;
-                g.refVar = true; g.refGoster = true;
-                sonuc = true;
+                if (g.refDC) {
+                    g.refBMP = yeni;
+                    g.refEski = (HBITMAP)SelectObject(g.refDC, g.refBMP);
+                    g.refW = w; g.refH = h;
+                    g.refVar = true; g.refGoster = true;
+                    sonuc = true;
+                } else {
+                    DeleteObject(yeni);   // DC acilamadi: bitmap'i sizdirmadan vazgec
+                }
             } else if (yeni) {
                 DeleteObject(yeni);
             }
@@ -4166,7 +4201,7 @@ static void ArayuzCiz(HDC dc, RECT tum)
 
     SetBkMode(dc, TRANSPARENT);
 
-    // Arac butonlari (iki satir)
+    // Arac butonlari (dort satir)
     for (int i = 0; i < ARAC_SAYISI; i++) {
         RECT r = AracButonRect(i);
         FillRect(dc, &r, g.arac == (Arac)i ? fSecili : fBeyaz);
@@ -4586,6 +4621,11 @@ static void KaynakGoster()
     DWORD boyut = SizeofResource(NULL, r);
     const char* veri = (const char*)LockResource(h);
     if (!veri || !boyut) return;
+    // UTF-8 BOM varsa atla; yoksa metin penceresinin basinda gorunmez
+    // bir karakter (FEFF) kalirdi
+    if (boyut >= 3 && (BYTE)veri[0] == 0xEF && (BYTE)veri[1] == 0xBB && (BYTE)veri[2] == 0xBF) {
+        veri += 3; boyut -= 3;
+    }
 
     int uzunluk = MultiByteToWideChar(CP_UTF8, 0, veri, (int)boyut, NULL, 0);
     if (uzunluk <= 0) return;
@@ -4648,8 +4688,13 @@ static void MetinBaslat(int cx, int cy)
     float z = ZoomF();
     int sx = g.panX + (int)(cx * z);
     int sy = TOOLBAR_H + g.panY + (int)(cy * z);
-    int yukseklik = (int)((12 + g.kalinlik * 3) * z);
-    if (yukseklik < 14) yukseklik = 14;
+    // Kutu yazi boyu, tuvale uygulanan yazi boyuyla (MetniUygula: 8 + kalinlik*3)
+    // ayni olmali; ekranda yalnizca yaklasim oraniyla olceklenir. Eskiden
+    // kutuda (12 + kalinlik*3) kullaniliyordu: yazilan ile uygulanan farkli
+    // boyutta cikiyordu.
+    int punto = 8 + g.kalinlik * 3;
+    int yukseklik = (int)(punto * z + 0.5);
+    if (yukseklik < 12) yukseklik = 12;
     g.metinX = cx; g.metinY = cy;
     g.metinFont = CreateFontW(-yukseklik, 0, 0, 0, FW_NORMAL, FALSE, FALSE, FALSE,
                               DEFAULT_CHARSET, OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS,
@@ -4675,6 +4720,7 @@ static void SecimSerbest()
     }
     g.secimAktif = false;
     g.secimKesildi = false;
+    g.secimYapisti = false;
 }
 
 static void SecimUygula()
@@ -4715,6 +4761,7 @@ static void SecimKes()
     DeleteObject(f);
     g.secimEv = g.secim;
     g.secimKesildi = true;
+    g.secimYapisti = false;   // kesme: Esc icerigi eski yerine geri koyar
 }
 
 // ------------------------------------------------------------
@@ -4725,8 +4772,16 @@ static void PanoyaKopyala()
     // Yuzen (kesilmis/yapistirilmis) secim once tuvale demirlenir; yoksa
     // kopyalanan goruntu secim icerigi yerine ALTINDAKI bos tuval olurdu
     // (yuzen icerik secimDC'de durur, BolgeAl tuvalDC'den okur)
-    if (g.secimAktif && g.secimKesildi) SecimUygula();
+    // Secim dikdortgeni demirlemeden ONCE saklanir: SecimUygula secimi
+    // kapatip secimAktif'i sifirladigi icin eskiden kopyala hep TUM tuvali
+    // kopyaliyordu (yuzen secim varken secim yerine tum resim panoya gidiyordu).
     RECT kaynak = g.secimAktif ? g.secim : RECT{0, 0, g.tuvalW, g.tuvalH};
+    if (g.secimAktif && g.secimKesildi) SecimUygula();
+    // Secim tuvalin disina tasmis olabilir (boyut degisti/donduruldu): kirp
+    if (kaynak.left   < 0)          kaynak.left   = 0;
+    if (kaynak.top    < 0)          kaynak.top    = 0;
+    if (kaynak.right  > g.tuvalW)   kaynak.right  = g.tuvalW;
+    if (kaynak.bottom > g.tuvalH)   kaynak.bottom = g.tuvalH;
     int w = kaynak.right - kaynak.left, h = kaynak.bottom - kaynak.top;
     if (w <= 0 || h <= 0) return;
 
@@ -4771,6 +4826,19 @@ static void PanodanYapistir()
     BITMAPINFOHEADER* bh = (BITMAPINFOHEADER*)GlobalLock(bellek);
     if (!bh) { CloseClipboard(); return; }
 
+    // Bozuk/hatali pano verisine karsi dogrulama: baslik boyutu, resim
+    // boyutlari ve piksel verisinin pano bellegine sigmasi denetlenir.
+    // Eskiden bunlar denetimsizdi; pano belleginin otesine okuma tasma
+    // riski vardi (baska uygulamalarin hatali CF_DIB verileri).
+    DWORD bellekBoy = (DWORD)GlobalSize(bellek);
+    if (bh->biSize < sizeof(BITMAPINFOHEADER) || (size_t)bh->biSize > bellekBoy) {
+        GlobalUnlock(bellek); CloseClipboard(); return;
+    }
+    // Boyut denetimi biHeight == INT_MIN tasmasini da kapsar (0 ve +-8192 disi red)
+    if (bh->biWidth < 1 || bh->biWidth > 8192 ||
+        bh->biHeight == 0 || bh->biHeight < -8192 || bh->biHeight > 8192) {
+        GlobalUnlock(bellek); CloseClipboard(); return;
+    }
     int w = bh->biWidth;
     int h = bh->biHeight > 0 ? bh->biHeight : -bh->biHeight;
     int baytRenk = bh->biBitCount / 8;
@@ -4781,6 +4849,11 @@ static void PanodanYapistir()
     // BI_BITFIELDS (biSize==40) basligin ardindan 3 maske DWORD'u gelir;
     // piksel verisi onlardan sonra baslar (or. baska uygulamalardan kopyalar)
     DWORD ek = (bh->biCompression == BI_BITFIELDS && bh->biSize == sizeof(BITMAPINFOHEADER)) ? 12 : 0;
+    // DIB satirlari 4 bayta hizalidir; toplam veri pano bellegine sigmali
+    size_t satirBayt = ((size_t)w * baytRenk + 3) / 4 * 4;
+    if ((size_t)bh->biSize + ek + satirBayt * (size_t)h > bellekBoy) {
+        GlobalUnlock(bellek); CloseClipboard(); return;
+    }
     BYTE* veri = (BYTE*)bh + bh->biSize + ek;
 
     SecimUygula();   // onceki secimi kapat
@@ -4810,6 +4883,7 @@ static void PanodanYapistir()
     if (kopyaW == w && kopyaH == h) {
         BITMAPINFO bi = {};
         bi.bmiHeader = *bh;      // yukari/asagi yon isareti korunur
+        bi.bmiHeader.biSize = sizeof(BITMAPINFOHEADER);   // V4/V5 baslik 40 bayta iner
         bi.bmiHeader.biCompression = BI_RGB;   // standart BGR dizilimi
         SetDIBits(g.secimDC, g.secimBMP, 0, h, veri, &bi, DIB_RGB_COLORS);
     } else {
@@ -4821,6 +4895,7 @@ static void PanodanYapistir()
         HBITMAP tEski = (HBITMAP)SelectObject(tDC, tBMP);
         BITMAPINFO bi = {};
         bi.bmiHeader = *bh;
+        bi.bmiHeader.biSize = sizeof(BITMAPINFOHEADER);   // V4/V5 baslik 40 bayta iner
         bi.bmiHeader.biCompression = BI_RGB;   // standart BGR dizilimi
         SetDIBits(tDC, tBMP, 0, h, veri, &bi, DIB_RGB_COLORS);
         BitBlt(g.secimDC, 0, 0, kopyaW, kopyaH, tDC, 0, 0, SRCCOPY);
@@ -4838,6 +4913,7 @@ static void PanodanYapistir()
     g.secimEv = g.secim;
     g.secimAktif = true;
     g.secimKesildi = true;   // icerik zaten yuzuyor
+    g.secimYapisti = true;   // panodan geldi: Esc yapistirmayi iptal eder
     g.arac = ARAC_SECIM;
     g.degisti = true;
     InvalidateRect(g.pencere, NULL, FALSE);
@@ -4922,6 +4998,29 @@ static bool DosyaKaydetYol(const wchar_t* yol)
     return BmpKaydet(yol);
 }
 
+// Kaydetme penceresinde uzanti yazilmadiysa secili suzgece uygun uzantiyi ekler.
+// Uzanti yalnizca DOSYA ADI icinde aranir: eskiden tum yol tarandigi icin
+// klasor adinda nokta olan bir yerde (or. C:\resim.v2\manzara) uzanti var
+// saniliyor, eklenmiyor ve dosya uzantisiz BMP olarak kaydediliyordu.
+static void KaydetUzantisiEkle(wchar_t* yol, int filtreIdx)
+{
+    const wchar_t* son = wcsrchr(yol, L'\\');
+    const wchar_t* bolu = wcsrchr(yol, L'/');
+    if (bolu && (!son || bolu > son)) son = bolu;
+    const wchar_t* ad = son ? son + 1 : yol;
+    if (wcschr(ad, L'.')) return;       // dosya adinda uzanti zaten var
+    const wchar_t* uz = L".png";        // 1 = tum resimler grubu
+    switch (filtreIdx) {
+    case 2: uz = L".bmp"; break;
+    case 3: uz = L".png"; break;
+    case 4: uz = L".jpg"; break;
+    case 5: uz = L".gif"; break;
+    case 6: uz = L".tif"; break;
+    case 7: uz = L".ico"; break;
+    }
+    if (wcslen(yol) + wcslen(uz) < MAX_PATH) wcscat(yol, uz);
+}
+
 static bool KaydetSor(bool farkli)
 {
     // Yarim metin ve yuzen secim de kayda dahil olsun; yoksa kaydedilen
@@ -4949,18 +5048,7 @@ static bool KaydetSor(bool farkli)
     // Uzanti yazilmadiysa secili suzgece uygun uzantiyi ekle.
     // (Eskiden hep .png eklenirdi; GIF secip 'resim' yazan kullanici
     // farkinda olmadan PNG dosyasi kaydediyordu.)
-    if (!wcsrchr(yol, L'.')) {
-        const wchar_t* uz = L".png";    // 1 = tum resimler grubu
-        switch (ofn.nFilterIndex) {
-        case 2: uz = L".bmp"; break;
-        case 3: uz = L".png"; break;
-        case 4: uz = L".jpg"; break;
-        case 5: uz = L".gif"; break;
-        case 6: uz = L".tif"; break;
-        case 7: uz = L".ico"; break;
-        }
-        wcscat_s(yol, uz);
-    }
+    KaydetUzantisiEkle(yol, ofn.nFilterIndex);
 
     if (DosyaKaydetYol(yol)) {
         wcscpy_s(g.dosyaYolu, yol);
@@ -5035,6 +5123,19 @@ static void OnizlemeSerbest()
     }
 }
 
+// Belgeyi degistiren menu/kisayol komutlarinin ortak on hazirligi:
+// acik metni uygula, yuzen secimi demirle, yarim kalmis serbest cokgen/egri
+// durumunu birak. Eskiden yarim cokgen 'Temizle'/'Yeni' gibi komutlardan
+// sonra da yasiyordu: yeni belgeye ilk tik cokgenin ESKI noktasindan cizgi
+// cekiyor, kendi gecmis kaydini da acmiyordu.
+static void KomutHazirlik()
+{
+    MetniUygula();
+    SecimUygula();
+    g.egriAsama = 0;
+    g.cokgenSayi = 0;
+}
+
 // ------------------------------------------------------------
 //  Pencere proseduru
 // ------------------------------------------------------------
@@ -5081,13 +5182,13 @@ static LRESULT CALLBACK PencereProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         }
         // Efektler
         if (LOWORD(wp) >= MENU_EF_BASE && LOWORD(wp) < MENU_EF_BASE + 20) {
-            MetniUygula(); SecimUygula();
+            KomutHazirlik();
             EfektUygula(LOWORD(wp) - MENU_EF_BASE);
             return 0;
         }
         // Hazir tuval boyutlari
         if (LOWORD(wp) >= MENU_BOYUT_PRE && LOWORD(wp) < MENU_BOYUT_PRE + BOYUT_PRE_SAYISI) {
-            MetniUygula(); SecimUygula();
+            KomutHazirlik();
             int i = LOWORD(wp) - MENU_BOYUT_PRE;
             // Boyut degisimi de geri alinabilir (gecmis korunur)
             GecmisPush();
@@ -5108,7 +5209,7 @@ static LRESULT CALLBACK PencereProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         }
         switch (LOWORD(wp)) {
         case MENU_YENI:
-            MetniUygula(); SecimUygula();
+            KomutHazirlik();
             if (!DegisiklikSor(hwnd)) return 0;
             GecmisPush();
             {
@@ -5122,7 +5223,7 @@ static LRESULT CALLBACK PencereProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             InvalidateRect(hwnd, NULL, FALSE);
             return 0;
         case MENU_TEMIZLE:
-            MetniUygula(); SecimUygula();
+            KomutHazirlik();
             GecmisPush();
             {
                 HBRUSH f = CreateSolidBrush(RGB(255, 255, 255));
@@ -5134,7 +5235,7 @@ static LRESULT CALLBACK PencereProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             InvalidateRect(hwnd, NULL, FALSE);
             return 0;
         case MENU_AC: {
-            MetniUygula(); SecimUygula();
+            KomutHazirlik();
             if (!DegisiklikSor(hwnd)) return 0;
             wchar_t yol[MAX_PATH] = L"";
             OPENFILENAMEW ofn = {};
@@ -5163,14 +5264,14 @@ static LRESULT CALLBACK PencereProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         case MENU_FARKLI_KAYDET:
             if (KaydetSor(true)) g.degisti = false;
             return 0;
-        case MENU_GERI_AL: MetniUygula(); SecimUygula(); GeriAl(); return 0;
-        case MENU_YINELE:  MetniUygula(); SecimUygula(); Yinele(); return 0;
-        case MENU_DON90:   MetniUygula(); SecimUygula(); Dondur90(true);  return 0;
-        case MENU_DON270:  MetniUygula(); SecimUygula(); Dondur90(false); return 0;
-        case MENU_AYNAY:   MetniUygula(); SecimUygula(); Aynala(true);  return 0;
-        case MENU_AYNAD:   MetniUygula(); SecimUygula(); Aynala(false); return 0;
+        case MENU_GERI_AL: KomutHazirlik(); GeriAl(); return 0;
+        case MENU_YINELE:  KomutHazirlik(); Yinele(); return 0;
+        case MENU_DON90:   KomutHazirlik(); Dondur90(true);  return 0;
+        case MENU_DON270:  KomutHazirlik(); Dondur90(false); return 0;
+        case MENU_AYNAY:   KomutHazirlik(); Aynala(true);  return 0;
+        case MENU_AYNAD:   KomutHazirlik(); Aynala(false); return 0;
         case MENU_BOYUTLANDIR: {
-            MetniUygula(); SecimUygula();
+            KomutHazirlik();
             int w = g.tuvalW, h = g.tuvalH;
             if (BoyutDialogu(hwnd, w, h)) {
                 // Boyut degisimi de geri alinabilir (gecmis korunur)
@@ -5272,8 +5373,8 @@ static LRESULT CALLBACK PencereProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             // Menu yolundakiyle ayni hazirlik: acik metin ve yuzen secim
             // once uygulanir; yoksa boyut degisimi geri alinirken secim
             // koordinatlari eski boyutta kalip gecersizlesirdi
-            case 'Z': MetniUygula(); SecimUygula(); GeriAl(); return 0;
-            case 'Y': MetniUygula(); SecimUygula(); Yinele(); return 0;
+            case 'Z': KomutHazirlik(); GeriAl(); return 0;
+            case 'Y': KomutHazirlik(); Yinele(); return 0;
             case 'S': if (KaydetSor(false)) g.degisti = false; return 0;
             case 'O': SendMessageW(hwnd, WM_COMMAND, MENU_AC, 0); return 0;
             case 'N': SendMessageW(hwnd, WM_COMMAND, MENU_YENI, 0); return 0;
@@ -5305,9 +5406,31 @@ static LRESULT CALLBACK PencereProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
                     GeriAl();
                 }
                 g.egriAsama = 0;
+                if (g.secimTanimla) {
+                    // Cizilmekte olan secim dikdortgenini iptal et; eskiden Esc
+                    // yok sayiliyor, fare birakilinca secim yine olusuyordu
+                    g.secimTanimla = false;
+                    ReleaseCapture();
+                    SecimSerbest();
+                    InvalidateRect(hwnd, NULL, FALSE);
+                    return 0;
+                }
+                if (g.secimTasima) {
+                    // Tasima surerken iptal: fare yakalamasini birak; asagidaki
+                    // yuzen secim iptali icerigi eski yerine koyar / yapistirmayi atar
+                    g.secimTasima = false;
+                    ReleaseCapture();
+                }
                 if (g.secimAktif && g.secimKesildi) {
-                    BitBlt(g.tuvalDC, g.secimEv.left, g.secimEv.top, g.secimW, g.secimH,
-                           g.secimDC, 0, 0, SRCCOPY);
+                    // Kesilen/tasinan icerik eski yerine geri konur; panodan
+                    // yapistirilan icerik ise tuvalin altina hic dokunmadigi
+                    // icin Esc ile yalnizca birakilir (eskiden yapistirma
+                    // Esc'e basinca sessizce tuvale isleniyordu).
+                    if (!g.secimYapisti)
+                        BitBlt(g.tuvalDC, g.secimEv.left, g.secimEv.top, g.secimW, g.secimH,
+                               g.secimDC, 0, 0, SRCCOPY);
+                    else
+                        GecmisPop();   // iptal edilen yapistirmanin bos kaydini at
                     SecimSerbest();
                     InvalidateRect(hwnd, NULL, FALSE);
                 }
@@ -5718,6 +5841,11 @@ static LRESULT CALLBACK PencereProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         int cx, cy;
         Ekran2Tuval(x, y, cx, cy);
         DurumGuncelle(cx, cy);
+
+        // Egri araci kontrol noktasi beklerken onizleme fareyi izlesin (eskiden
+        // onizleme yalnizca ilk boyamada ciziliyor, fare oynatilinca guncellenmiyordu)
+        if (g.arac == ARAC_EGRI && g.egriAsama == 2 && !g.panTut)
+            InvalidateRect(hwnd, NULL, FALSE);
 
         if (g.panTut) {
             g.panX = g.panBasPX + (x - g.panBas.x);

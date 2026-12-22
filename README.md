@@ -41,6 +41,8 @@ No dependencies to install — everything links statically against the Windows A
 | `paint.cpp` | The entire program (single translation unit, ~6200 lines) |
 | `kaynak.rc` | Resource script: app icon + embedded source code |
 | `ikon.ico` | Application icon |
+| `DUZELTMELER.md` | Bug-fix report (Turkish) - v2.2 |
+| `DUZELTMELER_v2.3.md` | Bug-fix report (Turkish) - v2.3 |
 
 A ready-to-run `minipaint.exe` is attached to the [Releases](../../releases) page.
 
@@ -87,6 +89,8 @@ Kurulacak bağımlılık yok — her şey Windows API'sine statik olarak bağlan
 | `paint.cpp` | Programın tamamı (tek derleme birimi, ~6200 satır) |
 | `kaynak.rc` | Kaynak betiği: uygulama simgesi + gömülü kaynak kodu |
 | `ikon.ico` | Uygulama simgesi |
+| `DUZELTMELER.md` | Hata düzeltme raporu (Türkçe) - v2.2 |
+| `DUZELTMELER_v2.3.md` | Hata düzeltme raporu (Türkçe) - v2.3 |
 
 Çalıştırmaya hazır `minipaint.exe` dosyası [Releases](../../releases) sayfasına eklenmiştir.
 
